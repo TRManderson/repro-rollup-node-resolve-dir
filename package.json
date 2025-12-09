@@ -1,0 +1,8 @@
+{
+  "name": "repro-rollup-node-resolve-dir",
+  "type": "module",
+  "packageManager": "pnpm@10.22.0",
+  "scripts": {
+    "test": "cd rollup-pkg && pnpm build && pnpm test"
+  }
+}

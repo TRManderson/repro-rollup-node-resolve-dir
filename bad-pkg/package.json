@@ -1,0 +1,8 @@
+{
+  "name": "bad-pkg",
+  "main": "index.js",
+  "files": [
+    "**/*.js",
+    "**/*.json"
+  ]
+}

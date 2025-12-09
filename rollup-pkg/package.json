@@ -1,0 +1,16 @@
+{
+  "name": "rollup-pkg",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "rollup -c rollup.config.js",
+    "test": "node out/test.js"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.53.3"
+  },
+  "dependencies": {
+    "bad-pkg": "workspace:^"
+  },
+  "packageManager": "pnpm@10.22.0"
+}
